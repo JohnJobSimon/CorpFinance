@@ -1,0 +1,8 @@
+Source: Yahoo Finance via yfinance 1.8.0 (yf.download, interval='1d', auto_adjust=True)
+Download date: 2026-11-10
+Requested window: 2016-09-01 to 2026-10-01 (end exclusive)
+Tickers: XOM, CVX, NEM, JPM, MSFT, PG, WMT, NEE, CAT, UNP, UNH, LLY, PLD, VZ, HD
+Currency (fast_info): {'XOM': 'USD', 'CVX': 'USD', 'NEM': 'USD', 'JPM': 'USD', 'MSFT': 'USD', 'PG': 'USD', 'WMT': 'USD', 'NEE': 'USD', 'CAT': 'USD', 'UNP': 'USD', 'UNH': 'USD', 'LLY': 'USD', 'PLD': 'USD', 'VZ': 'USD', 'HD': 'USD'}
+Daily rows: 2533; first 2016-09-01, last 2026-09-30
+Missing daily values per ticker: {'XOM': 0, 'CVX': 0, 'NEM': 0, 'JPM': 0, 'MSFT': 0, 'PG': 0, 'WMT': 0, 'NEE': 0, 'CAT': 0, 'UNP': 0, 'UNH': 0, 'LLY': 0, 'PLD': 0, 'VZ': 0, 'HD': 0}
+Snapshot file: prices_daily_adjusted_2026-11-10.csv
