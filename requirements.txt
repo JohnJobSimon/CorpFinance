@@ -1,0 +1,12 @@
+pandas
+numpy
+scipy
+pyportfolioopt
+cvxpy
+plotnine
+mizani
+matplotlib
+openpyxl
+yfinance
+nbconvert
+ipykernel
