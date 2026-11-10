@@ -1,0 +1,16 @@
+Company,Ticker,Sector (GICS),Monthly returns (N),Annualised mean return (%),Annualised SD (%)
+Exxon Mobil Corp.,XOM,Energy,120,14.54,28.39
+Chevron Corp.,CVX,Energy,120,15.03,28.38
+Newmont Corp.,NEM,Materials,120,19.00,34.29
+JPMorgan Chase & Co.,JPM,Financials,120,21.73,24.34
+Microsoft Corp.,MSFT,Information Technology,120,25.79,22.76
+Procter & Gamble Co.,PG,Consumer Staples,120,8.98,16.93
+Walmart Inc.,WMT,Consumer Staples,120,18.25,19.17
+NextEra Energy Inc.,NEE,Utilities,120,14.04,21.75
+Caterpillar Inc.,CAT,Industrials,120,29.66,32.40
+Union Pacific Corp.,UNP,Industrials,120,15.23,23.56
+UnitedHealth Group Inc.,UNH,Health Care,120,15.47,28.92
+Eli Lilly and Co.,LLY,Health Care,120,32.47,28.46
+Prologis Inc.,PLD,Real Estate,120,14.81,24.67
+Verizon Communications Inc.,VZ,Communication Services,120,5.94,19.11
+Home Depot Inc.,HD,Consumer Discretionary,120,13.09,23.21
