@@ -18,7 +18,7 @@ giving 120 monthly returns, Oct 2016 to Sep 2026; prices in USD).
 ## Reproduce
 
 ```bash
-python3 -m venv .venv
+python3 -m venv .venv   # developed with Python 3.14
 source .venv/bin/activate
 pip install -r requirements.txt
 jupyter nbconvert --to notebook --execute --inplace notebooks/technical_assignment.ipynb
