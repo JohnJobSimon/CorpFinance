@@ -1,0 +1,5 @@
+Portfolio,Description,Weight bounds,Annualised mean return (%),Annualised SD (%),Sharpe ratio
+P1,"Minimum variance, no short sales",0% to 100%,16.36293193986636,11.822228913040165,1.0203602069116335
+P2,"Maximum Sharpe ratio, no short sales",0% to 100%,26.202189111181124,14.863921120225223,1.4735135455864996
+P3,"Minimum variance, bounded short sales",−100% to 100%,16.896331163570263,11.644163831585761,1.0817720658826242
+P4,"Maximum Sharpe ratio, bounded short sales",−100% to 100%,32.666132328929315,17.473758717656064,1.6233560727988785

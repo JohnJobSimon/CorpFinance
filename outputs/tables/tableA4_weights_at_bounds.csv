@@ -1,0 +1,5 @@
+Portfolio,At lower bound,At upper bound (100%),Not at a bound
+P1,"CVX, CAT, UNP, PLD, HD",none,"XOM, NEM, JPM, MSFT, PG, WMT, NEE, UNH, LLY, VZ"
+P2,"XOM, CVX, PG, UNP, UNH, PLD, VZ, HD",none,"NEM, JPM, MSFT, WMT, NEE, CAT, LLY"
+P3,none,none,"XOM, CVX, NEM, JPM, MSFT, PG, WMT, NEE, CAT, UNP, UNH, LLY, PLD, VZ, HD"
+P4,none,none,"XOM, CVX, NEM, JPM, MSFT, PG, WMT, NEE, CAT, UNP, UNH, LLY, PLD, VZ, HD"
