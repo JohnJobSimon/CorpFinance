@@ -26,3 +26,18 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/technical_assignme
 
 The saved price files are the dataset of record: Yahoo restates adjusted
 prices after every dividend, so a fresh download will differ slightly.
+
+## Submission PDFs
+
+```bash
+# Notebook -> PDF (professor's command; needs Chromium via Playwright once)
+playwright install chromium
+jupyter nbconvert --to webpdf --template classic notebooks/technical_assignment.ipynb
+# -> notebooks/technical_assignment.pdf  (submission Appendix A)
+
+# Monthly prices -> PDF
+python scripts/make_price_appendix.py
+# -> outputs/appendix_prices.pdf  (submission Appendix B)
+```
+
+The submission is one PDF: report (with coversheet) -> notebook PDF -> prices appendix.
